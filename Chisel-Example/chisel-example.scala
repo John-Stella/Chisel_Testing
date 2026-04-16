@@ -6,6 +6,7 @@
 //> using options -Xfatal-warnings -Ywarn-dead-code -Ywarn-unused -Ymacro-annotations
 
 import chisel3._
+//import chisel3.tester._
 // _root_ disambiguates from package chisel3.util.circt if user imports chisel3.util._
 import _root_.circt.stage.ChiselStage
 
@@ -26,6 +27,23 @@ class Foo extends Module {
   }
 }
 
+/*
+// Setup a test for the Foo module
+test(new Foo) { c =>
+  // Test case 1: a, b, c are true, d, e,
+  // f are false, foo is 42, bar is 0
+  c.a.poke(true.B)
+  c.b.poke(true.B)
+  c.c.poke(true.B)
+  c.d.poke(false.B)
+  c.e.poke(false.B)
+  c.f.poke(false.B)
+  c.foo.poke(42.U)
+  c.bar.poke(0.U)
+  c.io.out.expect(42.U) // Expect out to be 42
+}
+*/
+
 object Main extends App {
   //println(
     ChiselStage.emitSystemVerilogFile(
@@ -34,3 +52,4 @@ object Main extends App {
     )
   //)
 }
+
