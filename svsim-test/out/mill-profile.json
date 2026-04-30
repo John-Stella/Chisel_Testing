@@ -1,0 +1,408 @@
+[
+  {
+    "label": "svsimtest.mainClass",
+    "millis": 3,
+    "cached": true,
+    "inputsHash": 919809759
+  },
+  {
+    "label": "mill.scalalib.ZincWorkerModule.classpath",
+    "millis": 1,
+    "cached": true,
+    "inputsHash": 1748794006
+  },
+  {
+    "label": "mill.scalalib.ZincWorkerModule.zincLogDebug",
+    "millis": 1,
+    "inputsHash": 950028061,
+    "previousInputsHash": 62211766
+  },
+  {
+    "label": "mill.scalalib.ZincWorkerModule.worker",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "mill.scalalib.ZincWorkerModule.classpath",
+      "mill.scalalib.ZincWorkerModule.zincLogDebug"
+    ],
+    "inputsHash": 1678726555
+  },
+  {
+    "label": "svsimtest.scalaVersion",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": 172229788
+  },
+  {
+    "label": "svsimtest.upstreamCompileOutput",
+    "millis": 1,
+    "cached": true,
+    "inputsHash": 373095539
+  },
+  {
+    "label": "svsimtest.sources",
+    "millis": 1,
+    "inputsHash": 278330404,
+    "previousInputsHash": 1396094374
+  },
+  {
+    "label": "svsimtest.generatedSources",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": -261213138
+  },
+  {
+    "label": "svsimtest.allSources",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.sources",
+      "svsimtest.generatedSources"
+    ],
+    "inputsHash": -486074108
+  },
+  {
+    "label": "svsimtest.allSourceFiles",
+    "millis": 1,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.allSources"
+    ],
+    "inputsHash": 953805244
+  },
+  {
+    "label": "svsimtest.compileIvyDeps",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": 1754008200
+  },
+  {
+    "label": "svsimtest.platformSuffix",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": -1025923669
+  },
+  {
+    "label": "svsimtest.transitiveCompileIvyDeps",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.scalaVersion",
+      "svsimtest.platformSuffix",
+      "svsimtest.compileIvyDeps"
+    ],
+    "inputsHash": -2131223998
+  },
+  {
+    "label": "svsimtest.ivyDeps",
+    "millis": 1,
+    "cached": true,
+    "inputsHash": -188858479
+  },
+  {
+    "label": "svsimtest.mandatoryIvyDeps.super.mill.scalalib.JavaModule.mandatoryIvyDeps",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": 336969514
+  },
+  {
+    "label": "svsimtest.scalaOrganization",
+    "millis": 1,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.scalaVersion"
+    ],
+    "inputsHash": -1455187641
+  },
+  {
+    "label": "svsimtest.scalaLibraryIvyDeps",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.scalaOrganization",
+      "svsimtest.scalaVersion"
+    ],
+    "inputsHash": -1967172344
+  },
+  {
+    "label": "svsimtest.mandatoryIvyDeps",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.mandatoryIvyDeps.super.mill.scalalib.JavaModule.mandatoryIvyDeps",
+      "svsimtest.scalaLibraryIvyDeps"
+    ],
+    "inputsHash": 1712840624
+  },
+  {
+    "label": "svsimtest.transitiveIvyDeps",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.scalaVersion",
+      "svsimtest.platformSuffix",
+      "svsimtest.ivyDeps",
+      "svsimtest.mandatoryIvyDeps"
+    ],
+    "inputsHash": -1203171821
+  },
+  {
+    "label": "svsimtest.resolvedIvyDeps",
+    "millis": 1,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.transitiveCompileIvyDeps",
+      "svsimtest.transitiveIvyDeps",
+      "svsimtest.scalaVersion",
+      "svsimtest.scalaOrganization"
+    ],
+    "inputsHash": -444369013
+  },
+  {
+    "label": "svsimtest.transitiveCompileClasspath",
+    "millis": 1,
+    "cached": true,
+    "inputsHash": 443048474
+  },
+  {
+    "label": "svsimtest.compileResources",
+    "millis": 0,
+    "inputsHash": 1412737867,
+    "previousInputsHash": -1048396856
+  },
+  {
+    "label": "svsimtest.unmanagedClasspath",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": 1932682053
+  },
+  {
+    "label": "svsimtest.localCompileClasspath",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.compileResources",
+      "svsimtest.unmanagedClasspath"
+    ],
+    "inputsHash": 867386215
+  },
+  {
+    "label": "svsimtest.compileClasspath",
+    "millis": 1,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.resolvedIvyDeps",
+      "svsimtest.transitiveCompileClasspath",
+      "svsimtest.localCompileClasspath"
+    ],
+    "inputsHash": 213864072
+  },
+  {
+    "label": "svsimtest.javacOptions",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": 221333282
+  },
+  {
+    "label": "svsimtest.mandatoryScalacOptions",
+    "millis": 1,
+    "cached": true,
+    "inputsHash": -1181372907
+  },
+  {
+    "label": "svsimtest.scalacPluginIvyDeps",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": 323404060
+  },
+  {
+    "label": "svsimtest.enablePluginScalacOptions.super.mill.scalalib.ScalaModule.enablePluginScalacOptions",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.scalaVersion",
+      "svsimtest.platformSuffix",
+      "svsimtest.scalacPluginIvyDeps",
+      "svsimtest.scalaOrganization"
+    ],
+    "inputsHash": 342273619
+  },
+  {
+    "label": "svsimtest.scalacOptions",
+    "millis": 1,
+    "cached": true,
+    "inputsHash": -1334473309
+  },
+  {
+    "label": "svsimtest.allScalacOptions",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.mandatoryScalacOptions",
+      "svsimtest.enablePluginScalacOptions.super.mill.scalalib.ScalaModule.enablePluginScalacOptions",
+      "svsimtest.scalacOptions"
+    ],
+    "inputsHash": -761839877
+  },
+  {
+    "label": "svsimtest.scalaCompilerClasspath",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.scalaVersion",
+      "svsimtest.platformSuffix",
+      "svsimtest.scalaOrganization",
+      "svsimtest.scalaLibraryIvyDeps"
+    ],
+    "inputsHash": -2038905115
+  },
+  {
+    "label": "svsimtest.scalacPluginClasspath",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.scalaVersion",
+      "svsimtest.platformSuffix",
+      "svsimtest.scalacPluginIvyDeps",
+      "svsimtest.scalaOrganization"
+    ],
+    "inputsHash": 249066729
+  },
+  {
+    "label": "svsimtest.zincReportCachedProblems",
+    "millis": 1,
+    "inputsHash": 1443861841,
+    "previousInputsHash": 1695179734
+  },
+  {
+    "label": "svsimtest.compile",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.scalaVersion",
+      "mill.scalalib.ZincWorkerModule.worker",
+      "svsimtest.upstreamCompileOutput",
+      "svsimtest.allSourceFiles",
+      "svsimtest.compileClasspath",
+      "svsimtest.javacOptions",
+      "svsimtest.scalaOrganization",
+      "svsimtest.allScalacOptions",
+      "svsimtest.scalaCompilerClasspath",
+      "svsimtest.scalacPluginClasspath",
+      "svsimtest.zincReportCachedProblems"
+    ],
+    "inputsHash": -1731908899
+  },
+  {
+    "label": "svsimtest.finalMainClassOpt",
+    "millis": 1,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.mainClass",
+      "mill.scalalib.ZincWorkerModule.worker",
+      "svsimtest.compile"
+    ],
+    "inputsHash": -1541011643
+  },
+  {
+    "label": "svsimtest.finalMainClass",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.finalMainClassOpt"
+    ],
+    "inputsHash": 340651743
+  },
+  {
+    "label": "svsimtest.runIvyDeps",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": 124406667
+  },
+  {
+    "label": "svsimtest.resolvedRunIvyDeps",
+    "millis": 1,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.scalaVersion",
+      "svsimtest.platformSuffix",
+      "svsimtest.runIvyDeps",
+      "svsimtest.transitiveIvyDeps",
+      "svsimtest.scalaOrganization"
+    ],
+    "inputsHash": 1144001320
+  },
+  {
+    "label": "svsimtest.transitiveLocalClasspath",
+    "millis": 1,
+    "cached": true,
+    "inputsHash": 2021143433
+  },
+  {
+    "label": "svsimtest.resources",
+    "millis": 1,
+    "inputsHash": 305189668,
+    "previousInputsHash": -555403751
+  },
+  {
+    "label": "svsimtest.localClasspath",
+    "millis": 0,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.localCompileClasspath",
+      "svsimtest.resources",
+      "svsimtest.compile"
+    ],
+    "inputsHash": -1200096573
+  },
+  {
+    "label": "svsimtest.runClasspath",
+    "millis": 2,
+    "cached": true,
+    "dependencies": [
+      "svsimtest.resolvedRunIvyDeps",
+      "svsimtest.transitiveLocalClasspath",
+      "svsimtest.localClasspath"
+    ],
+    "inputsHash": -537609602
+  },
+  {
+    "label": "svsimtest.forkArgs",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": -29727006
+  },
+  {
+    "label": "svsimtest.forkEnv",
+    "millis": 1,
+    "inputsHash": 1174639702,
+    "previousInputsHash": -1273875318
+  },
+  {
+    "label": "svsimtest.forkWorkingDir",
+    "millis": 1,
+    "cached": true,
+    "inputsHash": -2126197370
+  },
+  {
+    "label": "svsimtest.runUseArgsFile",
+    "millis": 0,
+    "cached": true,
+    "inputsHash": -389567811
+  },
+  {
+    "label": "svsimtest.run",
+    "millis": 3385,
+    "cached": false,
+    "dependencies": [
+      "svsimtest.finalMainClass",
+      "svsimtest.runClasspath",
+      "svsimtest.forkArgs",
+      "svsimtest.forkEnv",
+      "svsimtest.forkWorkingDir",
+      "svsimtest.runUseArgsFile"
+    ],
+    "inputsHash": -1537013671,
+    "previousInputsHash": -1537013671
+  }
+]

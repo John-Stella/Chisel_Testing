@@ -49,6 +49,11 @@ object Main extends App {
     c.f.poke(false.B)
     c.foo.poke(42.U)
     c.bar.poke(0.U)
+    var outValue = c.out.peek()
+    println(s"Output before clock step: $outValue") // Peek the output before the clock step
+    c.clock.step(1) // Step the clock to update the output
+    outValue = c.out.peek() // Peek the output after the clock step
+    println(s"Output after clock step: $outValue") // Print the output after the clock step
     c.out.expect(42.U) // Expect out to be 42
   }
 }

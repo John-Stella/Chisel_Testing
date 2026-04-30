@@ -1,0 +1,15 @@
+{
+    "value": [
+        "-unchecked",
+        "-deprecation",
+        "-language:reflectiveCalls",
+        "-feature",
+        "-Xcheckinit",
+        "-Xfatal-warnings",
+        "-Ywarn-dead-code",
+        "-Ywarn-unused",
+        "-Ymacro-annotations"
+    ],
+    "valueHash": -1359179361,
+    "inputsHash": -1334473309
+}

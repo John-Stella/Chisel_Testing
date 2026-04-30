@@ -1,0 +1,18 @@
+{
+    "workerCache": {
+        "mill.scalalib.ZincWorkerModule.worker": {
+            "identityHashCode": 1165885151,
+            "inputHash": -963110498
+        }
+    },
+    "evalWatched": [
+        "ref:v0:c984eca8:/home/js/Documents/git-repos/Chisel_Testing/svsim-test/svsimtest/resources",
+        "ref:v0:860945bd:/home/js/Documents/git-repos/Chisel_Testing/svsim-test/svsimtest/src",
+        "ref:v0:c984eca8:/home/js/Documents/git-repos/Chisel_Testing/svsim-test/svsimtest/compile-resources"
+    ],
+    "moduleWatched": [],
+    "scriptImportGraph": [],
+    "classLoaderIdentity": [],
+    "runClasspath": [],
+    "runClasspathHash": 473519988
+}

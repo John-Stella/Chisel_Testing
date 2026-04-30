@@ -1,0 +1,9 @@
+{
+    "value": [
+        "ref:v0:c984eca8:/home/js/Documents/git-repos/Chisel_Testing/svsim-test/svsimtest/compile-resources",
+        "ref:v0:c984eca8:/home/js/Documents/git-repos/Chisel_Testing/svsim-test/svsimtest/resources",
+        "ref:v0:a769d0e7:/home/js/Documents/git-repos/Chisel_Testing/svsim-test/out/svsimtest/compile.dest/classes"
+    ],
+    "valueHash": -1580468845,
+    "inputsHash": -1200096573
+}

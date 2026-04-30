@@ -1,0 +1,22 @@
+{
+    "value": {
+        "seenScripts": [
+            [
+                "/home/js/Documents/git-repos/Chisel_Testing/ModularFIR/build.sc",
+                "import mill._\nimport mill.scalalib._\nimport mill.scalalib.scalafmt._\n\n// Define the main Scala module for Chisel testing\nobject fir extends ScalaModule with ScalafmtModule {\n  // Scala version for compilation\n  def scalaVersion = \"2.13.18\"\n\n  // Specify the main class for execution\n  def mainClass = Some(\"Main\")\n\n  // Define library dependencies\n  // Using ::: for plugins that need to be available at compile time\n  def ivyDeps = Agg(\n    ivy\"org.chipsalliance::chisel:7.11.0\"\n  )\n\n  // Compiler plugins (needed for Chisel macro annotations)\n  def scalacPluginIvyDeps = Agg(\n    ivy\"org.chipsalliance:::chisel-plugin:7.11.0\"\n  )\n\n  // Scala compiler options\n  def scalacOptions = Seq(\n    \"-unchecked\",\n    \"-deprecation\",\n    \"-language:reflectiveCalls\",\n    \"-feature\",\n    \"-Xcheckinit\",\n    \"-Xfatal-warnings\",\n    \"-Ywarn-dead-code\",\n    \"-Ywarn-unused\",\n    \"-Ymacro-annotations\"\n  )\n}\n"
+            ]
+        ],
+        "repos": [],
+        "ivyDeps": [],
+        "importGraphEdges": [
+            [
+                "/home/js/Documents/git-repos/Chisel_Testing/ModularFIR/build.sc",
+                []
+            ]
+        ],
+        "errors": [],
+        "millImport": false
+    },
+    "valueHash": -1003777589,
+    "inputsHash": -1811141102
+}

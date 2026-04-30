@@ -1,17 +1,17 @@
 {
   "name": "scala-cli",
   "argv": [
-    "C:\\Users\\johnc\\scoop\\apps\\scala-cli\\current\\scala-cli.exe",
+    "/home/js/.cache/scalacli/local-repo/bin/scala-cli/scala-cli",
     "bsp",
     "--json-options",
-    "C:\\Users\\johnc\\Documents\\GitHub\\Chisel\\Chisel_Testing\\Chisel-Example\\.scala-build\\ide-options-v2.json",
+    "/home/js/Documents/git-repos/Chisel_Testing/Chisel-Example/.scala-build/ide-options-v2.json",
     "--json-launcher-options",
-    "C:\\Users\\johnc\\Documents\\GitHub\\Chisel\\Chisel_Testing\\Chisel-Example\\.scala-build\\ide-launcher-options.json",
+    "/home/js/Documents/git-repos/Chisel_Testing/Chisel-Example/.scala-build/ide-launcher-options.json",
     "--envs-file",
-    "C:\\Users\\johnc\\Documents\\GitHub\\Chisel\\Chisel_Testing\\Chisel-Example\\.scala-build\\ide-envs.json",
-    "C:\\Users\\johnc\\Documents\\GitHub\\Chisel\\Chisel_Testing\\Chisel-Example\\chisel-example.scala"
+    "/home/js/Documents/git-repos/Chisel_Testing/Chisel-Example/.scala-build/ide-envs.json",
+    "/home/js/Documents/git-repos/Chisel_Testing/Chisel-Example/chisel-example.scala"
   ],
-  "version": "1.12.5",
+  "version": "1.13.0",
   "bspVersion": "2.1.1",
   "languages": [
     "scala",

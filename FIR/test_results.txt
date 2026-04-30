@@ -1,0 +1,49 @@
+Chisel Module Testing Results
+=============================
+
+Test 1:
+  Inputs: 1
+  Actual Output: 2
+  Expected Output: 2
+  Passed: true
+
+Test 2:
+  Inputs: 1,2
+  Actual Output: 5
+  Expected Output: 5
+  Passed: true
+
+Test 3:
+  Inputs: 1,2,3
+  Actual Output: 8
+  Expected Output: 8
+  Passed: true
+
+Test 4:
+  Inputs: 2,3,4
+  Actual Output: 11
+  Expected Output: 11
+  Passed: true
+
+Test 5:
+  Inputs: 5,10,15
+  Actual Output: 40
+  Expected Output: 40
+  Passed: true
+
+Test 6:
+  Inputs: 0,0,0
+  Actual Output: 0
+  Expected Output: 0
+  Passed: true
+
+Test 7:
+  Inputs: 7,3,9
+  Actual Output: 21
+  Expected Output: 21
+  Passed: true
+
+Summary:
+  Total Tests: 7
+  Passes: 7
+  Failures: 0

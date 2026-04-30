@@ -1,0 +1,20 @@
+{
+  "name": "scala-cli",
+  "argv": [
+    "/home/js/.cache/scalacli/local-repo/bin/scala-cli/scala-cli",
+    "bsp",
+    "--json-options",
+    "/home/js/Documents/git-repos/Chisel_Testing/FIR/mov_avg_test/.scala-build/ide-options-v2.json",
+    "--json-launcher-options",
+    "/home/js/Documents/git-repos/Chisel_Testing/FIR/mov_avg_test/.scala-build/ide-launcher-options.json",
+    "--envs-file",
+    "/home/js/Documents/git-repos/Chisel_Testing/FIR/mov_avg_test/.scala-build/ide-envs.json",
+    "/home/js/Documents/git-repos/Chisel_Testing/FIR/mov_avg_test/test_movingsum.scala"
+  ],
+  "version": "1.13.0",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}

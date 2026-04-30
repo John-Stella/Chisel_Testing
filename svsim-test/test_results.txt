@@ -1,0 +1,37 @@
+Chisel Module Testing Results
+=============================
+
+Test 1:
+  Inputs: a=false, b=false, c=false, d=false, e=false, f=false, foo=42, bar=99
+  Actual Output: 0
+  Expected Output: 0
+  Passed: true
+
+Test 2:
+  Inputs: a=true, b=true, c=true, d=false, e=false, f=false, foo=42, bar=99
+  Actual Output: 42
+  Expected Output: 42
+  Passed: true
+
+Test 3:
+  Inputs: a=false, b=false, c=false, d=true, e=true, f=true, foo=42, bar=99
+  Actual Output: 99
+  Expected Output: 99
+  Passed: true
+
+Test 4:
+  Inputs: a=true, b=true, c=true, d=true, e=true, f=true, foo=42, bar=99
+  Actual Output: 99
+  Expected Output: 99
+  Passed: true
+
+Test 5:
+  Inputs: a=true, b=true, c=true, d=false, e=false, f=false, foo=10, bar=99
+  Actual Output: 10
+  Expected Output: 10
+  Passed: true
+
+Summary:
+  Total Tests: 5
+  Passes: 5
+  Failures: 0

@@ -1,0 +1,16 @@
+{
+    "value": [
+        "-Xplugin:/home/js/.cache/coursier/v1/https/repo1.maven.org/maven2/org/chipsalliance/chisel-plugin_2.13.18/7.11.0/chisel-plugin_2.13.18-7.11.0.jar",
+        "-unchecked",
+        "-deprecation",
+        "-language:reflectiveCalls",
+        "-feature",
+        "-Xcheckinit",
+        "-Xfatal-warnings",
+        "-Ywarn-dead-code",
+        "-Ywarn-unused",
+        "-Ymacro-annotations"
+    ],
+    "valueHash": 940316195,
+    "inputsHash": 1797482832
+}

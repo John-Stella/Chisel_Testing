@@ -1,0 +1,18 @@
+{
+    "workerCache": {
+        "mill.scalalib.ZincWorkerModule.worker": {
+            "identityHashCode": 1208619652,
+            "inputHash": 1120218435
+        }
+    },
+    "evalWatched": [
+        "ref:v0:c984eca8:/home/js/Documents/git-repos/Chisel_Testing/ModularFIR/fir/compile-resources",
+        "ref:v0:0dec7bf6:/home/js/Documents/git-repos/Chisel_Testing/ModularFIR/fir/src",
+        "ref:v0:c984eca8:/home/js/Documents/git-repos/Chisel_Testing/ModularFIR/fir/resources"
+    ],
+    "moduleWatched": [],
+    "scriptImportGraph": [],
+    "classLoaderIdentity": [],
+    "runClasspath": [],
+    "runClasspathHash": 473519988
+}

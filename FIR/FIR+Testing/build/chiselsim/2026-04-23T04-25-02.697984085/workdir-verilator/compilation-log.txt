@@ -1,0 +1,76 @@
+make: Entering directory '/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/workdir-verilator'
+ls . | grep -v Makefile | grep -v execution-script.txt | grep -v sourceFiles.F | xargs rm -rf
+\
+/usr/local/bin/verilator \
+	'--cc' \
+	'--exe' \
+	'--build' \
+	'-o' \
+	'../simulation' \
+	'--top-module' \
+	'svsimTestbench' \
+	'--Mdir' \
+	'verilated-sources' \
+	'--assert' \
+	'-j' \
+	'0' \
+	'+incdir+/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/cover' \
+	'+incdir+/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/assert' \
+	'+incdir+/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/assume' \
+	'+incdir+/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification' \
+	'+incdir+/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources' \
+	'--timescale' \
+	'1ns/100ps' \
+	'-CFLAGS' \
+	'-std=c++17 -I/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/workdir-verilator -DSVSIM_ENABLE_VERILATOR_SUPPORT' \
+	'+define+ASSERT_VERBOSE_COND=!svsimTestbench.reset' \
+	'+define+PRINTF_COND=!svsimTestbench.reset' \
+	'+define+STOP_COND=!svsimTestbench.reset' \
+	'+define+layer$Verification$Assert$Temporal' \
+	'+define+layer$Verification$Assume$Temporal' \
+	'+define+layer$Verification$Cover$Temporal' \
+	'+define+RANDOMIZE_REG_INIT' \
+	'+define+RANDOMIZE_MEM_INIT' \
+	'+define+RANDOMIZE_DELAY=1' \
+	'+define+RANDOM=$urandom' \
+'-F' \
+	'/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/workdir-verilator/sourceFiles.F'
+%Error: /home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/workdir-verilator/../primary-sources/verification/cover/layers-MovingSum3-Verification-Cover.sv:4:12: Cannot find include file: 'layers-MovingSum3-Verification.sv'
+    4 |   `include "layers-MovingSum3-Verification.sv" // /home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/test_movingsum.scala:16:7
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.047 for more assistance.
+        ... Looked in:
+             /home/js/Documents/git-repos/Chisel_Testing/FIR/FIR/layers-MovingSum3-Verification.sv
+             /home/js/Documents/git-repos/Chisel_Testing/FIR/FIR/layers-MovingSum3-Verification.sv.v
+             /home/js/Documents/git-repos/Chisel_Testing/FIR/FIR/layers-MovingSum3-Verification.sv.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/cover/layers-MovingSum3-Verification.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/cover/layers-MovingSum3-Verification.sv.v
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/cover/layers-MovingSum3-Verification.sv.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/assert/layers-MovingSum3-Verification.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/assert/layers-MovingSum3-Verification.sv.v
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/assert/layers-MovingSum3-Verification.sv.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/assume/layers-MovingSum3-Verification.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/assume/layers-MovingSum3-Verification.sv.v
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/assume/layers-MovingSum3-Verification.sv.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/layers-MovingSum3-Verification.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/layers-MovingSum3-Verification.sv.v
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/verification/layers-MovingSum3-Verification.sv.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/layers-MovingSum3-Verification.sv
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/layers-MovingSum3-Verification.sv.v
+             Testing/build/chiselsim/2026-04-23T04-25-02.697984085/primary-sources/layers-MovingSum3-Verification.sv.sv
+             layers-MovingSum3-Verification.sv
+             layers-MovingSum3-Verification.sv.v
+             layers-MovingSum3-Verification.sv.sv
+             verilated-sources/layers-MovingSum3-Verification.sv
+             verilated-sources/layers-MovingSum3-Verification.sv.v
+             verilated-sources/layers-MovingSum3-Verification.sv.sv
+        ... With current working directory '/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/workdir-verilator'
+%Error: /home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/workdir-verilator/../primary-sources/verification/assert/layers-MovingSum3-Verification-Assert.sv:4:12: Cannot find include file: 'layers-MovingSum3-Verification.sv'
+    4 |   `include "layers-MovingSum3-Verification.sv" // /home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/test_movingsum.scala:16:7
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Error: /home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/workdir-verilator/../primary-sources/verification/assume/layers-MovingSum3-Verification-Assume.sv:4:12: Cannot find include file: 'layers-MovingSum3-Verification.sv'
+    4 |   `include "layers-MovingSum3-Verification.sv" // /home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/test_movingsum.scala:16:7
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Error: Exiting due to 3 error(s)
+make: *** [Makefile:12: simulation] Error 1
+make: Leaving directory '/home/js/Documents/git-repos/Chisel_Testing/FIR/FIR+Testing/build/chiselsim/2026-04-23T04-25-02.697984085/workdir-verilator'
