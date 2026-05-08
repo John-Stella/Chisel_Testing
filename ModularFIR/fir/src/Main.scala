@@ -4,7 +4,7 @@
  * Date: 4-26
  * Author: John Stella
  * Acknowledgements: https://www.chisel-lang.org/docs/cookbooks, https://github.com/chipsalliance/chisel/tree/main/README.md
- * VsCode Copilot: Claude Haiku 4.5 (MILL intigration, Inline autocompletion)
+ * VsCode Copilot: Claude Haiku 4.5 (MILL intigration, Inline autocompletion, Java File IO Template)
  */
 
 /** 
@@ -13,6 +13,8 @@
 
 import chisel3._
 import chisel3.simulator.ChiselSim
+import svsim.verilator.Backend.CompilationSettings
+import svsim.verilator.Backend.CompilationSettings.TraceKind
 import java.io.PrintWriter
 
 /** 
@@ -151,8 +153,30 @@ object Main extends App with ChiselSim {
   var finalOutput: Int = 0
   var stepCount: Int = 0
 
+  // Configure the simulator to generate VCD
+  implicit val backendSettingsModifications: svsim.BackendSettingsModifications =
+    new svsim.BackendSettingsModifications {
+      override def apply(settings: svsim.Backend.Settings): svsim.Backend.Settings =
+        settings match {
+          case v: CompilationSettings =>
+            v.withTraceStyle(Some(CompilationSettings.TraceStyle(
+              TraceKind.Vcd,
+              traceUnderscore = false,
+              traceStructs = false,
+              traceParams = false,
+              None,
+              None,
+              None
+            )))
+          case _ => settings
+        }
+    }
+
   // Instantiate module as dut and run the streaming test
   simulate(new FIR(cfg)) { dut =>
+    // Enable VCD waveform tracing
+    enableWaves()
+
     /**
     * Apply each input in the stream and record outputs
     * Note: .zipWithIndex reformats the list into a list of pairs (value, index)
